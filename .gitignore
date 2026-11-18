@@ -1,0 +1,11 @@
+# Scan data
+input.txt
+output.txt
+
+# Local files not meant to be pushed
+url_extractor.py
+tempCodeRunnerFile.py
+
+# Python
+__pycache__/
+*.pyc
